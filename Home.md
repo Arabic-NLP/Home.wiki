@@ -1,14 +1,14 @@
 # Home
 ## Getting Started
 
-* [[Getting started tutorial| bottom]] (coming soon) 
-* [[Make a contribution and report issues | x]]
-* [[FAQ | x]] (coming soon) 
+* [[Getting started tutorial| https://github.com/Arabic-NLP/Home/wiki/Getting-started-tutorial]] (coming soon) 
+* [[Make a contribution and report issues | https://github.com/Arabic-NLP/Home/wiki/Make-a-contribution-and-report-issues]]
+* [[FAQ | https://github.com/Arabic-NLP/Home/wiki/FAQ]] (coming soon) 
 
 ***
 
 ## Questions?
-* Take a look at our [[FAQ | x]] (coming soon) 
+* Take a look at our [[FAQ | https://github.com/Arabic-NLP/Home/wiki/FAQ]] (coming soon) 
 * Report a bug (please visit the repo of the bug and report it there)
 * Directly contact us:
 
