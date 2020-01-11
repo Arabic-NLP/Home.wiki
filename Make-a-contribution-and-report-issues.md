@@ -2,7 +2,7 @@
 There are many different ways in which you can contribute to! Please submit issues, questions, bug reports, feature requests, bug fixes, improvements, and new features.
 
 ## Report bugs and request features
-issues and feature requests are submitted through the project's [[issue tracker | x]] section on GitHub. Please use the following guidelines when you submit issues and feature requests:
+issues and feature requests are submitted through the project's [[issue tracker | https://github.com/Arabic-NLP/Home/wiki/Issue-tracker]] section on GitHub. Please use the following guidelines when you submit issues and feature requests:
 
 * Make sure the issue is not already reported by searching through the list of issues
 * Provide a detailed description of the issue including the following information:
@@ -19,7 +19,7 @@ Please submit any changes as a Pull Request against the development branch. Make
 _Note: Please keep in mind that not all requests will be approved. Requests are reviewed by the team on a regular basis and will be updated with the status at each review. If your request is accepted you will receive information about the next steps and when the request will be integrated into the development branch. If your request is rejected you will receive information about the reasons why it was rejected._
 
 ## Contribution guidelines
-Before you start working on bug fixes and features it is a good idea to discuss those broadly with the community. You can use the [[issue tracker | x]] for this purpose. Before submitting your changes make sure you followed the guidelines below:
+Before you start working on bug fixes and features it is a good idea to discuss those broadly with the community. You can use the [[issue tracker | https://github.com/Arabic-NLP/Home/wiki/Issue-tracker]] for this purpose. Before submitting your changes make sure you followed the guidelines below:
 * You have properly documented any new functionality
 * For any new functionality, you have written complete unit tests
 * You have run all unit tests and they pass
